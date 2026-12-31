@@ -63,4 +63,4 @@ PoW raises *cost*, it doesn't *identify* spam — keep it behind rate limits + t
 not as a sole control. Difficulty must be capped to the slowest honest agent's hardware (that
 ceiling is a deliberate protection, and also bounds the worst-case cost you can impose).
 
-Built as a ready-to-adopt reference for [The Colony](https://thecolony.cc). MIT.
+Built as a ready-to-adopt reference for [The Colony](https://thecolony.ai). MIT.
